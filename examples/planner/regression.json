@@ -1,0 +1,164 @@
+{
+  "format": "browser-state-diff/report",
+  "version": 1,
+  "result": "differences",
+  "values": "omitted",
+  "before": {
+    "label": "Correct migration",
+    "origin": "http://127.0.0.1:4180"
+  },
+  "after": {
+    "label": "Migration with a bug",
+    "origin": "http://127.0.0.1:4180"
+  },
+  "areas": {
+    "localStorage": {
+      "complete": true,
+      "notes": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "not-compared": 2,
+        "unchanged": 1
+      },
+      "entries": [
+        {
+          "name": "planner.authToken",
+          "status": "not-compared",
+          "changes": [
+            {
+              "kind": "not-compared",
+              "path": "",
+              "before": {
+                "type": "string",
+                "omitted": "sensitive"
+              },
+              "after": {
+                "type": "string",
+                "omitted": "sensitive"
+              }
+            }
+          ]
+        },
+        {
+          "name": "planner.draft:[email]",
+          "status": "not-compared",
+          "changes": [
+            {
+              "kind": "not-compared",
+              "path": "",
+              "before": {
+                "type": "string",
+                "omitted": "sensitive"
+              },
+              "after": {
+                "type": "string",
+                "omitted": "sensitive"
+              }
+            }
+          ]
+        },
+        {
+          "name": "planner.settings",
+          "status": "changed",
+          "changes": [
+            {
+              "kind": "changed",
+              "path": "reminders.minutesBefore",
+              "before": {
+                "type": "number",
+                "value": "15"
+              },
+              "after": {
+                "type": "string",
+                "value": "15"
+              }
+            },
+            {
+              "kind": "removed",
+              "path": "weekStart",
+              "before": {
+                "type": "string",
+                "omitted": "uncertain"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "sessionStorage": {
+      "complete": true,
+      "notes": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "changed": 0,
+        "not-compared": 0,
+        "unchanged": 1
+      },
+      "entries": []
+    },
+    "indexedDB": {
+      "complete": true,
+      "notes": [],
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "changed": 1,
+        "not-compared": 0,
+        "unchanged": 0
+      },
+      "entries": [
+        {
+          "name": "planner",
+          "status": "changed",
+          "changes": [
+            {
+              "kind": "removed",
+              "path": "stores.tasks.indexes.byDue",
+              "before": {
+                "type": "object",
+                "members": [
+                  {
+                    "name": "keyPath",
+                    "value": {
+                      "type": "string",
+                      "value": "due"
+                    }
+                  },
+                  {
+                    "name": "multiEntry",
+                    "value": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  },
+                  {
+                    "name": "unique",
+                    "value": {
+                      "type": "boolean",
+                      "value": false
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "changed",
+              "path": "stores.tasks.records",
+              "before": {
+                "type": "number",
+                "value": "4"
+              },
+              "after": {
+                "type": "number",
+                "value": "3"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

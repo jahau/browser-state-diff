@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Larkspur Planner (synthetic demo)</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="planner.css" />
+    <script type="module" src="planner.js"></script>
+  </head>
+  <body>
+    <h1>Larkspur Planner</h1>
+    <p>A made-up application for trying Browser State Diff. All of its data is invented.</p>
+    <p>Data in this browser: <strong id="release">none</strong></p>
+    <div class="buttons">
+      <button type="button" id="seed">1. Install release 1</button>
+      <button type="button" id="migrate">2. Update to release 2</button>
+      <button type="button" id="migrate-broken">2. Update to release 2 with a bug</button>
+      <button type="button" id="reset">Remove all data</button>
+    </div>
+    <ul id="tasks"></ul>
+  </body>
+</html>
