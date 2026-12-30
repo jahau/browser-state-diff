@@ -1,0 +1,4 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 2rem auto; padding: 0 1rem; color: #1f2a24; background: #f7faf7; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+button { font: inherit; padding: 0.4rem 0.9rem; border: 1px solid #47735b; border-radius: 6px; background: #fff; cursor: pointer; }
+button:hover { background: #e6f1ea; }

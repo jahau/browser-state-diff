@@ -1,0 +1,259 @@
+{
+  "format": "browser-state-diff/snapshot",
+  "version": 1,
+  "origin": "http://127.0.0.1:4180",
+  "label": "Correct migration",
+  "values": "omitted",
+  "localStorage": {
+    "complete": true,
+    "entries": [
+      {
+        "name": "planner.authToken",
+        "value": {
+          "type": "string",
+          "omitted": "sensitive"
+        }
+      },
+      {
+        "name": "planner.draft:[email]",
+        "value": {
+          "type": "string",
+          "omitted": "sensitive"
+        }
+      },
+      {
+        "name": "planner.schema",
+        "value": {
+          "type": "string",
+          "value": "2"
+        }
+      },
+      {
+        "name": "planner.settings",
+        "value": {
+          "type": "encoded",
+          "value": {
+            "type": "object",
+            "members": [
+              {
+                "name": "defaultList",
+                "value": {
+                  "type": "string",
+                  "omitted": "uncertain"
+                }
+              },
+              {
+                "name": "reminders",
+                "value": {
+                  "type": "object",
+                  "members": [
+                    {
+                      "name": "enabled",
+                      "value": {
+                        "type": "boolean",
+                        "value": true
+                      }
+                    },
+                    {
+                      "name": "minutesBefore",
+                      "value": {
+                        "type": "number",
+                        "value": "15"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "theme",
+                "value": {
+                  "type": "string",
+                  "value": "dark"
+                }
+              },
+              {
+                "name": "weekStart",
+                "value": {
+                  "type": "string",
+                  "omitted": "uncertain"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "sessionStorage": {
+    "complete": true,
+    "entries": [
+      {
+        "name": "planner.filter",
+        "value": {
+          "type": "string",
+          "value": "open"
+        }
+      }
+    ]
+  },
+  "indexedDB": {
+    "complete": true,
+    "entries": [
+      {
+        "name": "planner",
+        "value": {
+          "type": "object",
+          "members": [
+            {
+              "name": "stores",
+              "value": {
+                "type": "object",
+                "members": [
+                  {
+                    "name": "attachments",
+                    "value": {
+                      "type": "object",
+                      "members": [
+                        {
+                          "name": "autoIncrement",
+                          "value": {
+                            "type": "boolean",
+                            "value": true
+                          }
+                        },
+                        {
+                          "name": "indexes",
+                          "value": {
+                            "type": "object",
+                            "members": [
+                              {
+                                "name": "byTask",
+                                "value": {
+                                  "type": "object",
+                                  "members": [
+                                    {
+                                      "name": "keyPath",
+                                      "value": {
+                                        "type": "string",
+                                        "value": "taskId"
+                                      }
+                                    },
+                                    {
+                                      "name": "multiEntry",
+                                      "value": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    },
+                                    {
+                                      "name": "unique",
+                                      "value": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "name": "keyPath",
+                          "value": {
+                            "type": "string",
+                            "value": "id"
+                          }
+                        },
+                        {
+                          "name": "records",
+                          "value": {
+                            "type": "number",
+                            "value": "2"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "name": "tasks",
+                    "value": {
+                      "type": "object",
+                      "members": [
+                        {
+                          "name": "autoIncrement",
+                          "value": {
+                            "type": "boolean",
+                            "value": false
+                          }
+                        },
+                        {
+                          "name": "indexes",
+                          "value": {
+                            "type": "object",
+                            "members": [
+                              {
+                                "name": "byDue",
+                                "value": {
+                                  "type": "object",
+                                  "members": [
+                                    {
+                                      "name": "keyPath",
+                                      "value": {
+                                        "type": "string",
+                                        "value": "due"
+                                      }
+                                    },
+                                    {
+                                      "name": "multiEntry",
+                                      "value": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    },
+                                    {
+                                      "name": "unique",
+                                      "value": {
+                                        "type": "boolean",
+                                        "value": false
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        {
+                          "name": "keyPath",
+                          "value": {
+                            "type": "string",
+                            "value": "id"
+                          }
+                        },
+                        {
+                          "name": "records",
+                          "value": {
+                            "type": "number",
+                            "value": "4"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "type": "number",
+                "value": "2"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
